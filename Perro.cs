@@ -4,7 +4,7 @@ class Perro : Animal          // <-- los dos puntos significan "hereda de"
 {
     // Atributo propio de Perro
     public string Raza;
-
+///cambios 
     // Constructor  (llama al constructor del padre con "base")
     public Perro(string nombre, int edad, string raza)
         : base(nombre, edad)  // <-- pasa datos al constructor de Animal
